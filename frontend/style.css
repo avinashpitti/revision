@@ -31,3 +31,18 @@ form {
     border-radius: 5px;
     cursor: pointer;
 }
+
+@media (max-width:600px){
+    form{
+        width: calc(100% -30px);
+        padding:  20px;
+        margin: 20px auto;
+    }
+
+    form input[type="text"],
+    form input[type="email"],
+    form input[type="password"]{
+        width: 100%;
+    }
+}
+
