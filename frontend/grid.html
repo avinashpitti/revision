@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        .container{
+            display: grid;
+            /* grid-template-columns: 1fr 1fr 1fr; */
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            padding: 20px 30px;
+        }
+
+        .child{
+            background-color:blue ;
+            padding: 10px;
+            text-align: center;
+            color: white;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="child">Python</div>
+        <div class="child">HTML</div>
+        <div class="child">CSS</div>
+        <div class="child">JavaScript</div>
+        <div class="child">React</div>
+        <div class="child">FastAPI</div>
+    </div>
+</body>
+</html>
