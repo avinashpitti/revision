@@ -1,11 +1,12 @@
+import Counter from "./Counter"
+import Employee from "./Employee"
 function App(){
-  const name="Avinash";
-  const course="Python FullStack Development";
   return(
     <>
-      <h1>Hello {name}</h1>
-      <h2>Welcome to {course}</h2>
-      <p>your first topic is Python</p>
+      <Employee name="Rahul" role="Python Developer" salary={30000}/>
+      <Employee name="Priya" role="React Developer" salary={35000}/>
+      <Employee name="Arjun" role="Backend Developer" salary={40000}/>
+      <Counter/> 
     </>
   )
 }
